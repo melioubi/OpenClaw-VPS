@@ -1,0 +1,59 @@
+{
+  "skills": {
+    "entries": {
+      "authenticate-4geeks": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}"
+        }
+      },
+      "4geeks-authenticate": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}",
+          "BREATHECODE_API_URL": "${BREATHECODE_API_URL}"
+        }
+      },
+      "4geeks-get-my-projects": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}",
+          "BREATHECODE_API_URL": "${BREATHECODE_API_URL}",
+          "COHORT_ID": "${COHORT_ID}"
+        }
+      },
+      "4geeks-get-pending-work": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}",
+          "BREATHECODE_API_URL": "${BREATHECODE_API_URL}",
+          "COHORT_ID": "${COHORT_ID}"
+        }
+      },
+      "4geeks-get-progress-summary": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}",
+          "BREATHECODE_API_URL": "${BREATHECODE_API_URL}",
+          "COHORT_ID": "${COHORT_ID}"
+        }
+      },
+      "4geeks-get-active-cohort": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}",
+          "BREATHECODE_API_URL": "${BREATHECODE_API_URL}",
+          "ACADEMY_ID": "${ACADEMY_ID}"
+        }
+      },
+      "4geeks-get-upcoming-events": {
+        "enabled": true,
+        "env": {
+          "TOKEN_4GEEKS": "${TOKEN_4GEEKS}",
+          "BREATHECODE_API_URL": "${BREATHECODE_API_URL}",
+          "ACADEMY_ID": "${ACADEMY_ID}"
+        }
+      }
+    }
+  }
+}
